@@ -1,0 +1,15 @@
+<html>
+<body>
+<h1>Valorar oferta</h1>
+{{#oferta_seleccionada}}
+<form method="POST", action="/valoracion-oferta/{{id}}">
+Puntuacion (entre 1 y 10): <input type="number", step="1", name="input_puntuacion", min="0", max="10" required><br>
+Comentario: <input type="text", name="input_comentario", required><br>
+
+<input type="submit", value="Enviar valoracion">
+    <input type="hidden" name="_csrf" value="{{token}}"/>
+
+</form>
+{{/oferta_seleccionada}}
+</body>
+</html>

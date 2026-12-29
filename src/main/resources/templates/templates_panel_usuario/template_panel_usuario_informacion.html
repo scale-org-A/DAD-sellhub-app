@@ -1,0 +1,20 @@
+<html>
+<body>
+
+{{>templates_panel_usuario/template_barra_navegacion_panel_usuario}}
+
+<h2>Información</h2>
+
+{{#usuario_seleccionado}}
+<table>
+   <tr>
+   	<td>Nombre de usuario: </td>
+   	<td>{{nombre}}</td>
+   </tr> 
+</table>
+
+<a href="/enviar-correo/{{usuario_seleccionado.nombre}}">Enviar mensaje</a>
+{{/usuario_seleccionado}}
+
+</body>
+</html>
